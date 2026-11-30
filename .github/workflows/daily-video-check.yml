@@ -3,7 +3,7 @@ name: Daily YouTube Video Check
 on:
   schedule:
     # Run every day at 4:00 PM UTC (adjust to your preferred time)
-    - cron: '0 13 * * *'
+    - cron: '0 11 * * *'
   workflow_dispatch: # Allows manual triggering from GitHub UI
 
 jobs:
